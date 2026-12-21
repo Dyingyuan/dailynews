@@ -18,6 +18,8 @@ export const CATEGORIES = [
   { key: "paper", tagColor: "violet", label: "论文", feedLabel: "论文", section: "论文研究", guide: "以新研究方法、实验设计与发现为核心的论文、技术报告、新基准或研究数据集。系统性红队实验属于研究；既有榜单成绩归模型，真实事故的新闻调查归行业。" },
   { key: "tip", tagColor: "green", label: "教程", section: "技巧与观点", guide: "读者可以照着使用的方法、提示词、工具用法、工程实践复盘与技术讲解。重点是可复用的做法；单纯发布工具归产品，只有态度和预测而无做法归观点。", commentary: true },
   { key: "opinion", tagColor: "purple", label: "观点", section: "技巧与观点", guide: "重点是作者的解释、判断、主张、预测、评论或访谈观点。讨论市场不自动归行业，作者是名人不自动归观点。", commentary: true },
+  { key: "pet", tagColor: "green", label: "宠物", feedLabel: "宠物", section: "宠物", guide: "宠物相关的信息：宠物食品与用品、宠物医疗与健康、宠物行业公司与法规、领养与救助、宠物文化现象与讨论。纯萌宠日常或带货种草不算。" },
+  { key: "game", tagColor: "blue", label: "游戏", feedLabel: "游戏", section: "游戏", guide: "游戏相关的信息：新游戏发售、版本更新与测试、厂商与工作室动态、赛事与电竞、游戏行业商业与监管、玩家社区热点。纯攻略合集、折扣促销不算。" },
 ] as const satisfies ReadonlyArray<{ key: string; tagColor: string; label: string; feedLabel?: string; section: string; guide: string; commentary?: true }>;
 
 /**
@@ -41,12 +43,14 @@ export const ITEM_TYPES = ["model_release", "product_launch", "tool_or_prompt", 
 /** 每篇资料的第一个标签必须是这些“分类标签”之一。 */
 export const CATEGORY_TAGS = [
   "产品更新", "模型发布", "论文/研究", "开源/仓库", "教程/实践", "现象/趋势", "大佬观点", "评测/基准", "安全/对齐", "行业动态", "政策/监管",
+  "宠物动态", "游戏动态",
   "非AI/通用工具", "其他",
 ] as const;
 
 /** 可选的主题标签。 */
 export const TOPIC_TAGS = [
   "Agent", "编码", "推理", "多模态", "语音", "视频", "图像生成", "RAG", "端侧", "数据/训练", "搜索", "部署/工程", "开源生态", "具身智能", "MCP/工具调用",
+  "宠物健康", "宠物用品", "主机/PC", "手游", "电竞",
 ] as const;
 
 /** 可选的实体标签（公司、机构、平台）。 */
@@ -63,6 +67,8 @@ export const TAG_SYNONYMS: Readonly<Record<string, string>> = {
   产品: "产品更新", 更新: "产品更新", 发布: "模型发布", 模型: "模型发布", 趋势: "现象/趋势", 现象: "现象/趋势", 观点: "大佬观点",
   视频生成: "视频", 非ai: "非AI/通用工具", "non-ai": "非AI/通用工具", 通用工具: "非AI/通用工具", 工程工具: "非AI/通用工具",
   安全扫描: "非AI/通用工具", devops: "非AI/通用工具", 行业: "行业动态", 动态: "行业动态",
+  宠物: "宠物动态", 宠物行业: "宠物动态", 宠物新闻: "宠物动态", 萌宠: "宠物动态",
+  游戏: "游戏动态", 游戏行业: "游戏动态", 游戏新闻: "游戏动态", 电竞: "游戏动态", "游戏发售": "游戏动态",
 };
 
 /** 网页前端展示的标签名：把内部斜杠写法换成自然短词，null 表示不对读者展示（存储、接口与后台仍保留原标签）。 */

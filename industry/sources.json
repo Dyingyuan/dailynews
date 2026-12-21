@@ -365,6 +365,304 @@
       ],
       "site_fulltext": false,
       "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-guardian-pets",
+      "name": "The Guardian · Pets",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.theguardian.com/lifeandstyle/pets/rss",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-petfoodindustry",
+      "name": "PetfoodIndustry",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.petfoodindustry.com/rss",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-ign",
+      "name": "IGN",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://feeds.ign.com/ign/all",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-gamespot",
+      "name": "GameSpot",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.gamespot.com/feeds/mashup/",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-vg247",
+      "name": "VG247",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.vg247.com/feed",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-eurogamer",
+      "name": "Eurogamer",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.eurogamer.net/feed",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-pcgamer",
+      "name": "PC Gamer",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.pcgamer.com/rss/",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-rps",
+      "name": "Rock Paper Shotgun",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.rockpapershotgun.com/feed",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-polygon",
+      "name": "Polygon",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.polygon.com/rss/index.xml",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-gamesindustry",
+      "name": "GamesIndustry.biz",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.gamesindustry.biz/feed",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "rss-vetpractice",
+      "name": "Veterinary Practice News",
+      "kind": "rss",
+      "config": {
+        "feedUrl": "https://www.veterinarypracticenews.com/feed/",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 240,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-gamersky-news",
+      "name": "游民星空",
+      "kind": "web_list",
+      "config": {
+        "url": "https://www.gamersky.com/news/",
+        "itemSelector": "div.Mid2L_con li",
+        "linkSelector": "a.tt",
+        "titleSelector": "a.tt",
+        "publishedAtSelector": ".time",
+        "publishedAtUtcOffset": "+08:00",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-gamersky-shouyou",
+      "name": "游民星空 · 手游",
+      "kind": "web_list",
+      "config": {
+        "url": "https://shouyou.gamersky.com/",
+        "itemSelector": "ul.Rtext li",
+        "linkSelector": "a",
+        "titleSelector": ".tit a",
+        "publishedAtUtcOffset": "+08:00",
+        "_aihot": {
+          "initialBackfillLimit": 6
+        },
+        "detail": {
+          "publishedAtSelector": ".Mid2L_tit .detail",
+          "publishedAtRegex": "(\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2})",
+          "maxFetches": 10
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 120,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
+    },
+    {
+      "id": "web-17173-news",
+      "name": "17173 · 新闻",
+      "kind": "web_list",
+      "config": {
+        "url": "https://news.17173.com/",
+        "itemSelector": "li.item",
+        "linkSelector": ".tit a",
+        "titleSelector": ".tit a",
+        "publishedAtUtcOffset": "+08:00",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        }
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
     }
   ]
 }

@@ -57,9 +57,9 @@
 
 1. **`parseMode: "html"`**——列表页的日期（`<span class="time">2026-12-21 11:29:52</span>`）只有 HTML 里有，
    默认的 Jina Markdown 会把日期丢掉。
-2. **`JINA_API_KEY=anonymous`**——引擎原本要求必须配 Jina key 才会走这条路（`jinaConfigured()`）。
-   本项目 `packages/backend/src/providers/jina.ts` 打了个小补丁：key 为 `anonymous` 时请求不带
-   `Authorization` 头，走 r.jina.ai 的免密钥额度（约 20 次/分钟）。
+2. **`JINA_API_KEY`**——引擎原本要求必须配 Jina key 才会走这条路（`jinaConfigured()`）。正式用法是填真 key
+   （`JINA_API_KEY=jina_...`）；本项目 `packages/backend/src/providers/jina.ts` 另打了个小补丁：key 为
+   `anonymous` 时请求不带 `Authorization` 头，走 r.jina.ai 的免密钥额度（约 20 次/分钟），没 key 时的应急开关。
 3. **`budgets` 表的 jina 行要调大**——默认 `per_minute=5`，一次抓 8 篇正文只能用 4 篇，剩下的
    `body_status=unconfirmed`（没正文 → `prefilter` 返回 null → 永远不会入选）。把它改成
    `per_minute=15, per_hour=100, per_day=500` 就稳了。

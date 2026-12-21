@@ -663,6 +663,32 @@
       ],
       "site_fulltext": false,
       "syndicate_fulltext": false
+    },
+    {
+      "id": "web-3dmgame-news",
+      "name": "3DM游戏网 · 新闻",
+      "kind": "web_list",
+      "config": {
+        "url": "https://r.jina.ai/https://www.3dmgame.com/news/",
+        "itemSelector": "div.Revision_list ul li",
+        "linkSelector": "a.bt",
+        "titleSelector": "a.bt",
+        "publishedAtSelector": ".bq .time",
+        "publishedAtUtcOffset": "+08:00",
+        "_aihot": {
+          "initialBackfillLimit": 8
+        },
+        "parseMode": "html"
+      },
+      "tier": "T1_5",
+      "owner_entity_id": null,
+      "participation_mode": "editorial",
+      "interval_minutes": 60,
+      "tags": [
+        "媒体"
+      ],
+      "site_fulltext": false,
+      "syndicate_fulltext": false
     }
   ]
 }

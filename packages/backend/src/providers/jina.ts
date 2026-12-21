@@ -49,7 +49,8 @@ export async function jinaRead(
     { service: "jina", model: null, purpose: opts.purpose, subject: opts.subject, identity: { url: targetUrl, day, format: opts.format ?? "markdown", ...read, ...remove }, requestSummary: { url: targetUrl } },
     async () => {
       const res = await guardedFetch(`${base}/${targetUrl}`, {
-        headers: { authorization: `Bearer ${key}`, "x-return-format": opts.format ?? "markdown", accept: "text/plain", ...tolerance, ...remove },
+        // JINA_API_KEY=anonymous 时走 r.jina.ai 的免密钥额度（20 次/分钟），不带 Authorization 头
+        headers: { ...(key === "anonymous" ? {} : { authorization: `Bearer ${key}` }), "x-return-format": opts.format ?? "markdown", accept: "text/plain", ...tolerance, ...remove },
         timeoutMs: 60_000,
         maxBytes: 6 * 1024 * 1024,
         beforeSendError: rejectConnectFailure,

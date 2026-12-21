@@ -32,8 +32,39 @@
 | `web-gamersky-news` | https://www.gamersky.com/news/ | 主机 / PC / 综合 |
 | `web-gamersky-shouyou` | https://shouyou.gamersky.com/ | 手游 |
 | `web-17173-news` | https://news.17173.com/ | 网游 / 手游综合 |
+| `web-3dmgame-news` | https://www.3dmgame.com/news/ | 主机 / PC / 手游 / 电竞（经 Jina，见下） |
 
 中文 `web_list` 源的配置要点见下文「踩坑记录」。
+
+### 3DM 为什么走 Jina
+
+新加坡机房直连 `www.3dmgame.com` 被它家 CDN（kkddosdns）直接拒，TCP 连接 20 秒超时（HTTP、手机版、子域名全试过）。
+但 `r.jina.ai` 能正常渲染它的列表页和正文，所以这个源配成：
+
+```json
+{
+  "url": "https://r.jina.ai/https://www.3dmgame.com/news/",
+  "parseMode": "html",
+  "itemSelector": "div.Revision_list ul li",
+  "linkSelector": "a.bt",
+  "titleSelector": "a.bt",
+  "publishedAtSelector": ".bq .time",
+  "publishedAtUtcOffset": "+08:00"
+}
+```
+
+配置方式有三点要注意：
+
+1. **`parseMode: "html"`**——列表页的日期（`<span class="time">2026-12-21 11:29:52</span>`）只有 HTML 里有，
+   默认的 Jina Markdown 会把日期丢掉。
+2. **`JINA_API_KEY=anonymous`**——引擎原本要求必须配 Jina key 才会走这条路（`jinaConfigured()`）。
+   本项目 `packages/backend/src/providers/jina.ts` 打了个小补丁：key 为 `anonymous` 时请求不带
+   `Authorization` 头，走 r.jina.ai 的免密钥额度（约 20 次/分钟）。
+3. **`budgets` 表的 jina 行要调大**——默认 `per_minute=5`，一次抓 8 篇正文只能用 4 篇，剩下的
+   `body_status=unconfirmed`（没正文 → `prefilter` 返回 null → 永远不会入选）。把它改成
+   `per_minute=15, per_hour=100, per_day=500` 就稳了。
+
+正文抓取不用额外配置：`content/extract.ts` 直连失败会自动回落到 Jina（`body_fallback`）。
 
 ## 非 Docker 部署（Linux 服务器）
 

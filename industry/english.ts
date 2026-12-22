@@ -12,6 +12,8 @@ export const CATEGORY_EN: Record<CategoryKey, { label: string; feedLabel: string
   paper: { label: "Papers", feedLabel: "Papers", section: "Research papers" },
   tip: { label: "Tutorials", feedLabel: "Tutorials", section: "Tips & opinions" },
   opinion: { label: "Opinion", feedLabel: "Opinion", section: "Tips & opinions" },
+  pet: { label: "Pets", feedLabel: "Pets", section: "Pets" },
+  game: { label: "Games", feedLabel: "Games", section: "Games" },
 };
 
 /** 标签（含 TAG_DISPLAY 里给读者看的短词）。 */
@@ -22,6 +24,9 @@ export const TAG_EN: Record<string, string> = {
   Agent: "Agents", 编码: "Coding", 推理: "Reasoning", 多模态: "Multimodal", 语音: "Voice", 视频: "Video", 图像生成: "Image generation", RAG: "RAG",
   端侧: "On-device", "数据/训练": "Data & training", 数据与训练: "Data & training", 搜索: "Search", "部署/工程": "Engineering", 工程部署: "Engineering",
   开源生态: "Open source", 具身智能: "Embodied AI", "MCP/工具调用": "MCP & tool use", "MCP 与工具调用": "MCP & tool use",
+  // 宠物 / 游戏（Daily News 扩展）
+  宠物动态: "Pet news", 宠物健康: "Pet health", 宠物用品: "Pet supplies",
+  游戏动态: "Game news", "主机/PC": "Console & PC", 手游: "Mobile games", 电竞: "Esports",
 };
 
 /** 主题（topics.json 的 slug）：名字和一句话介绍。 */
